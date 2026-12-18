@@ -1,0 +1,12 @@
+.env
+.git
+.venv
+venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.coverage
+htmlcov
+reports/evaluations
+reports/load
+reports/traces
